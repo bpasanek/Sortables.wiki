@@ -4,15 +4,15 @@ This puzzle poetry project aims to remediate Bob Cobbing's sound poem as a React
 
 Here's the poem transcribed:
 
-wan\r
-do
-tree
-fear
-fife
-seeks
-siphon
-eat
-neighbor
-den
-elephan'
+wan  
+do  
+tree  
+fear  
+fife  
+seeks  
+siphon  
+eat  
+neighbor  
+den  
+elephan'  
 twirl
