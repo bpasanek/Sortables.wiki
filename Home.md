@@ -4,7 +4,7 @@ This puzzle poetry project aims to remediate Bob Cobbing's sound poem as a React
 
 Here's the poem transcribed:
 
-wan
+wan\r
 do
 tree
 fear
